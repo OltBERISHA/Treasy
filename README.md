@@ -1,2 +1,2 @@
 # Treasy
-travel easy
+Travel easy and safe.
