@@ -1,0 +1,48 @@
+{
+  "currency": "EUR",
+  "offers": [
+    {
+      "id": "city-hotel",
+      "name": "City Hotel Room",
+      "basePrice": 50,
+      "seasons": [
+        { "name": "Low",  "from": "01-01", "to": "04-30", "pricePerNight": 40 },
+        { "name": "High", "from": "05-01", "to": "09-30", "pricePerNight": 80 },
+        { "name": "Low",  "from": "10-01", "to": "12-31", "pricePerNight": 40 }
+      ],
+      "addons": [
+        { "id": "breakfast", "name": "Breakfast", "price": 5,  "per": "person-night" },
+        { "id": "parking",   "name": "Parking",   "price": 10, "per": "stay" }
+      ]
+    },
+    {
+      "id": "beach-apartment",
+      "name": "Beach Apartment",
+      "basePrice": 60,
+      "seasons": [
+        { "name": "Off", "from": "10-01", "to": "04-30", "pricePerNight": 35 },
+        { "name": "Shoulder", "from": "05-01", "to": "06-14", "pricePerNight": 70 },
+        { "name": "Peak", "from": "06-15", "to": "09-15", "pricePerNight": 120 },
+        { "name": "Shoulder", "from": "09-16", "to": "09-30", "pricePerNight": 70 }
+      ],
+      "addons": [
+        { "id": "cleaning",  "name": "Final cleaning", "price": 25, "per": "stay" },
+        { "id": "umbrella",  "name": "Beach umbrella", "price": 8,  "per": "night" }
+      ]
+    },
+    {
+      "id": "mountain-cabin",
+      "name": "Mountain Cabin",
+      "basePrice": 70,
+      "seasons": [
+        { "name": "Ski", "from": "12-01", "to": "03-15", "pricePerNight": 110 },
+        { "name": "Spring", "from": "03-16", "to": "06-30", "pricePerNight": 60 },
+        { "name": "Summer", "from": "07-01", "to": "11-30", "pricePerNight": 75 }
+      ],
+      "addons": [
+        { "id": "guide",    "name": "Hiking guide", "price": 30, "per": "person" },
+        { "id": "firewood", "name": "Firewood",     "price": 15, "per": "stay" }
+      ]
+    }
+  ]
+}
